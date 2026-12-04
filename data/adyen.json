@@ -4,18 +4,18 @@
   "source": "https://status.adyen.com/",
   "historySource": "https://status.adyen.com/incident-history#2026",
   "statusPage": "https://status.adyen.com/",
-  "fetchedAt": "2026-12-03T13:35:44.078Z",
-  "sourceUpdatedAt": "2026-12-03T13:35:44.078Z",
-  "updated": "2026-12-03T13:35:44.078Z",
+  "fetchedAt": "2026-12-04T17:35:02.680Z",
+  "sourceUpdatedAt": "2026-12-04T17:35:02.680Z",
+  "updated": "2026-12-04T17:35:02.680Z",
   "status": "Active incident",
   "activeIncidents": [
     {
-      "name": "Adyen active incident: Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods Updated December 03 2026, 10:46 CET Intersolve has confirmed that they are experiencing an issue. Their technical teams are working to resolve it as soon as possible. We will provide an update as soon as it becomes available. Identified December 02 2026, 22:59 CET We have identified an issue outside of our platform resulting in higher error rates for transactions processed through Intersolve starting at 22:00 CET. We have contacted Intersolve and we will provide an update as soon as it becomes available.",
+      "name": "Adyen active incident: Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods Updated December 04 2026, 09:47 CET Intersolve has informed us that its platform remains unavailable, and transactions processed continue to fail whilst there is no timeline for restoring service. This issue is outside of our control and is being resolved by Intersolve. We will provide a new update as soon as a restoration timeline is shared or service is restored. You can also follow Intersolve's progress on their status page: https://www.status.intersolve.com/ Updated December 03 2026, 10:46 CET Intersolve has confirmed that they are experiencing an issue. Their technical teams are working to resolve it as soon as possible. We will provide an update as soon as it becomes available. Identified December 02 2026, 22:59 CET We have identified an issue outside of our platform resulting in higher error rates for transactions processed through Intersolve starting at 22:00 CET. We have contacted Intersolve and we will provide an update as soon as it becomes available.",
       "body": "Detected from rendered Adyen public status page scrape.",
       "status": "active",
       "impact": "minor",
-      "created_at": "2026-12-03T13:35:44.078Z",
-      "updated_at": "2026-12-03T13:35:44.078Z",
+      "created_at": "2026-12-04T17:35:02.680Z",
+      "updated_at": "2026-12-04T17:35:02.680Z",
       "incident_updates": [
         {
           "body": "Detected from rendered Adyen public status page scrape."
@@ -26,6 +26,20 @@
   "activeMaintenances": [],
   "upcomingMaintenances": [],
   "recentIncidents": [
+    {
+      "name": "Delay in processing of modifications for the India region",
+      "body": "Component: Payments",
+      "status": "resolved",
+      "impact": "minor",
+      "created_at": "2026-12-04T10:53:00.000Z",
+      "updated_at": "2026-12-04T10:53:00.000Z",
+      "resolved_at": "2026-12-04T10:53:00.000Z",
+      "incident_updates": [
+        {
+          "body": "Component: Payments"
+        }
+      ]
+    },
     {
       "name": "Cielo is experiencing higher error rates",
       "body": "Detected from Adyen incident history page scrape.",
@@ -42,7 +56,7 @@
     },
     {
       "name": "Intersolve is experiencing higher error rates",
-      "body": "Detected from Adyen incident history page scrape.",
+      "body": "Component: Payments",
       "status": "resolved",
       "impact": "minor",
       "created_at": "2026-12-02T21:59:00.000Z",
@@ -50,21 +64,7 @@
       "resolved_at": "2026-12-02T21:59:00.000Z",
       "incident_updates": [
         {
-          "body": "Detected from Adyen incident history page scrape."
-        }
-      ]
-    },
-    {
-      "name": "Settlement delay for a subset of transactions processed through Klarna",
-      "body": "Detected from Adyen incident history page scrape.",
-      "status": "resolved",
-      "impact": "minor",
-      "created_at": "2026-12-02T03:17:00.000Z",
-      "updated_at": "2026-12-02T03:17:00.000Z",
-      "resolved_at": "2026-12-02T03:17:00.000Z",
-      "incident_updates": [
-        {
-          "body": "Detected from Adyen incident history page scrape."
+          "body": "Component: Payments"
         }
       ]
     },
