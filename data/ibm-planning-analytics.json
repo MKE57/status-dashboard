@@ -3,7 +3,7 @@
   "cacheStatus": "ok",
   "source": "https://status.ai-apps-comms.ibm.com/announcement/iotm/api/v1/ext/1nS00axYWJZEkaNISKwKAi4ZaLCXam495VbYfjO6y%2BM%3D/notices.json",
   "statusPage": "https://status.ai-apps-comms.ibm.com/planninganalytics",
-  "fetchedAt": "2026-12-11T20:34:09.076Z",
+  "fetchedAt": "2026-12-12T10:44:54.765Z",
   "sourceUpdatedAt": "2026-12-11T19:01:41.000Z",
   "updated": "2026-12-11T19:01:41.000Z",
   "status": "Operational",
@@ -162,5 +162,5 @@
       ]
     }
   ],
-  "noticeCount": 86
+  "noticeCount": 84
 }
