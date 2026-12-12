@@ -4,9 +4,9 @@
   "source": "https://status.adyen.com/",
   "historySource": "https://status.adyen.com/incident-history#2026",
   "statusPage": "https://status.adyen.com/",
-  "fetchedAt": "2026-12-09T00:22:59.855Z",
-  "sourceUpdatedAt": "2026-12-09T00:22:59.855Z",
-  "updated": "2026-12-09T00:22:59.855Z",
+  "fetchedAt": "2026-12-12T02:38:08.412Z",
+  "sourceUpdatedAt": "2026-12-12T02:38:08.412Z",
+  "updated": "2026-12-12T02:38:08.412Z",
   "status": "Active incident",
   "activeIncidents": [
     {
@@ -14,8 +14,8 @@
       "body": "Detected from rendered Adyen public status page scrape.",
       "status": "active",
       "impact": "minor",
-      "created_at": "2026-12-09T00:22:59.855Z",
-      "updated_at": "2026-12-09T00:22:59.855Z",
+      "created_at": "2026-12-12T02:38:08.412Z",
+      "updated_at": "2026-12-12T02:38:08.412Z",
       "incident_updates": [
         {
           "body": "Detected from rendered Adyen public status page scrape."
@@ -27,27 +27,27 @@
   "upcomingMaintenances": [],
   "recentIncidents": [
     {
-      "name": "Cartes Bancaires 3D Secure is experiencing higher error rates",
-      "body": "Detected from Adyen incident history page scrape.",
+      "name": "Partial degraded performance for modifications and Customer Area payments details",
+      "body": "Component: Payments",
       "status": "resolved",
       "impact": "minor",
-      "created_at": "2026-12-08T17:38:00.000Z",
-      "updated_at": "2026-12-08T17:38:00.000Z",
-      "resolved_at": "2026-12-08T17:38:00.000Z",
+      "created_at": "2026-12-11T20:59:00.000Z",
+      "updated_at": "2026-12-11T20:59:00.000Z",
+      "resolved_at": "2026-12-11T20:59:00.000Z",
       "incident_updates": [
         {
-          "body": "Detected from Adyen incident history page scrape."
+          "body": "Component: Payments"
         }
       ]
     },
     {
-      "name": "Swish is experiencing higher error rates",
+      "name": "Multibanco is experiencing higher error rates",
       "body": "Detected from Adyen incident history page scrape.",
       "status": "resolved",
       "impact": "minor",
-      "created_at": "2026-12-08T01:56:00.000Z",
-      "updated_at": "2026-12-08T01:56:00.000Z",
-      "resolved_at": "2026-12-08T01:56:00.000Z",
+      "created_at": "2026-12-11T10:27:00.000Z",
+      "updated_at": "2026-12-11T10:27:00.000Z",
+      "resolved_at": "2026-12-11T10:27:00.000Z",
       "incident_updates": [
         {
           "body": "Detected from Adyen incident history page scrape."
@@ -56,7 +56,7 @@
     },
     {
       "name": "Intersolve is experiencing higher error rates",
-      "body": "Detected from Adyen incident history page scrape.",
+      "body": "Component: Payments",
       "status": "resolved",
       "impact": "minor",
       "created_at": "2026-12-02T21:59:00.000Z",
@@ -64,7 +64,7 @@
       "resolved_at": "2026-12-02T21:59:00.000Z",
       "incident_updates": [
         {
-          "body": "Detected from Adyen incident history page scrape."
+          "body": "Component: Payments"
         }
       ]
     },
