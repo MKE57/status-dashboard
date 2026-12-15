@@ -3,9 +3,9 @@
   "cacheStatus": "ok",
   "source": "https://status.ai-apps-comms.ibm.com/announcement/iotm/api/v1/ext/1nS00axYWJZEkaNISKwKAi4ZaLCXam495VbYfjO6y%2BM%3D/notices.json",
   "statusPage": "https://status.ai-apps-comms.ibm.com/planninganalytics",
-  "fetchedAt": "2026-12-12T10:44:54.765Z",
-  "sourceUpdatedAt": "2026-12-11T19:01:41.000Z",
-  "updated": "2026-12-11T19:01:41.000Z",
+  "fetchedAt": "2026-12-15T02:49:16.164Z",
+  "sourceUpdatedAt": "2026-12-15T02:06:50.000Z",
+  "updated": "2026-12-15T02:06:50.000Z",
   "status": "Operational",
   "activeIncidents": [],
   "activeMaintenances": [],
@@ -13,31 +13,31 @@
   "recentIncidents": [
     {
       "name": "IBM Planning Analytics – Planning Analytics Workspace Upgrade - EU/North America",
-      "body": "Dear IBM Planning Analytics customers, IBM will begin deployment of Planning Analytics Workspace 2.1.26 on December 15th 2026, 2:00_to_5:00_UTC for Europe, Canada, and the United States data centres. You may continue to use your Planning Analytics application during this time. The What's New feature list for Planning Analytics Workspace 2.1.26 can be found here Defect corrections can be found here After login, you may view the Planning Analytics Workspace version by clicking the question mark on the black toolbar in the top-right corner, then selecting ‘About IBM Planning Analytics’. Questions and comments can be directed through the IBM Planning Analytics Community Discussion here",
-      "status": "published",
+      "body": "Dear Customers, We are starting this deployment for the dedicated data centers for round 2. Regards Planning Analytics Team",
+      "status": "updated",
       "impact": "",
       "created_at": "2026-12-11T19:01:41.000Z",
-      "updated_at": "2026-12-11T19:01:41.000Z",
+      "updated_at": "2026-12-15T02:06:50.000Z",
       "scheduled_for": null,
       "scheduled_until": null,
       "incident_updates": [
         {
-          "body": "Dear IBM Planning Analytics customers, IBM will begin deployment of Planning Analytics Workspace 2.1.26 on December 15th 2026, 2:00_to_5:00_UTC for Europe, Canada, and the United States data centres. You may continue to use your Planning Analytics application during this time. The What's New feature list for Planning Analytics Workspace 2.1.26 can be found here Defect corrections can be found here After login, you may view the Planning Analytics Workspace version by clicking the question mark on the black toolbar in the top-right corner, then selecting ‘About IBM Planning Analytics’. Questions and comments can be directed through the IBM Planning Analytics Community Discussion here"
+          "body": "Dear Customers, We are starting this deployment for the dedicated data centers for round 2. Regards Planning Analytics Team"
         }
       ]
     },
     {
       "name": "IBM Planning Analytics – Planning Analytics Workspace Upgrade - Asia Pacific",
-      "body": "Dear IBM Planning Analytics customers, IBM will begin deployment of Planning Analytics Workspace 2.1.26 overnight on December 14th 2026, 14:00_to_16:00_UTC, beginning with Asia-Pacific and Singapore, then to Europe, Canada, and the United States data centres. You may continue to use your Planning Analytics application during this time. The What's New feature list for Planning Analytics Workspace 2.1.26 can be found here Defect corrections can be found here After login, you may view the Planning Analytics Workspace version by clicking the question mark on the black toolbar in the top-right corner, then selecting ‘About IBM Planning Analytics’. Questions and comments can be directed through the IBM Planning Analytics Community Discussion here",
-      "status": "published",
+      "body": "Resolved 12/14/2026 3:33 PM UTC Dear Customer, This round of PAW 2.1.26 deployment is complete. The 2nd and final round is planned for later tonight and will be communicated on a different status update. Regards Planning Analytics Team Updated 12/14/2026 1:58 PM UTC Dear Customers, We are starting this deployment for the dedicated data centers for round 1. Regards Planning Analytics Team Published 12/11/2026 6:55 PM UTC Dear IBM Planning Analytics customers, IBM will begin deployment of Planning Analytics Workspace 2.1.26 overnight on December 14th 2026, 14:00_to_16:00_UTC, beginning with Asia-Pacific and Singapore, then to Europe, Canada, and the United States data centres. You may continue to use your Planning Analytics application during this time. The What's New feature list for Planning Analytics Workspace 2.1.26 can be found here Defect corrections can be found here After login, you may view the Planning Analytics Workspace version by clicking the question mark on the black toolbar in the top-right corner, then selecting ‘About IBM Planning Analytics’. Questions and comments can be directed through the IBM Planning Analytics Community Discussion here",
+      "status": "updated",
       "impact": "",
       "created_at": "2026-12-11T18:55:51.000Z",
-      "updated_at": "2026-12-11T18:55:51.000Z",
+      "updated_at": "2026-12-14T15:33:14.000Z",
       "scheduled_for": null,
       "scheduled_until": null,
       "incident_updates": [
         {
-          "body": "Dear IBM Planning Analytics customers, IBM will begin deployment of Planning Analytics Workspace 2.1.26 overnight on December 14th 2026, 14:00_to_16:00_UTC, beginning with Asia-Pacific and Singapore, then to Europe, Canada, and the United States data centres. You may continue to use your Planning Analytics application during this time. The What's New feature list for Planning Analytics Workspace 2.1.26 can be found here Defect corrections can be found here After login, you may view the Planning Analytics Workspace version by clicking the question mark on the black toolbar in the top-right corner, then selecting ‘About IBM Planning Analytics’. Questions and comments can be directed through the IBM Planning Analytics Community Discussion here"
+          "body": "Resolved 12/14/2026 3:33 PM UTC Dear Customer, This round of PAW 2.1.26 deployment is complete. The 2nd and final round is planned for later tonight and will be communicated on a different status update. Regards Planning Analytics Team Updated 12/14/2026 1:58 PM UTC Dear Customers, We are starting this deployment for the dedicated data centers for round 1. Regards Planning Analytics Team Published 12/11/2026 6:55 PM UTC Dear IBM Planning Analytics customers, IBM will begin deployment of Planning Analytics Workspace 2.1.26 overnight on December 14th 2026, 14:00_to_16:00_UTC, beginning with Asia-Pacific and Singapore, then to Europe, Canada, and the United States data centres. You may continue to use your Planning Analytics application during this time. The What's New feature list for Planning Analytics Workspace 2.1.26 can be found here Defect corrections can be found here After login, you may view the Planning Analytics Workspace version by clicking the question mark on the black toolbar in the top-right corner, then selecting ‘About IBM Planning Analytics’. Questions and comments can be directed through the IBM Planning Analytics Community Discussion here"
         }
       ]
     },
