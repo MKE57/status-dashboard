@@ -1,7 +1,7 @@
 {
   "provider": "IBM Controller",
   "cacheStatus": "ok",
-  "fetchedAt": "2026-12-14T23:14:47.949Z",
+  "fetchedAt": "2026-12-15T16:50:38.931Z",
   "status": "Operational",
   "activeIncidents": [],
   "activeMaintenances": [],
@@ -36,7 +36,7 @@
     {
       "name": "Resolved - IBM Planning Analytics and Controller on Cloud- SFTP Service Outage EU region",
       "body": "Resolved 09/15/2026 8:05 AM UTC Hello Team, IBM confirm that service are stable and File Transfer Service working as expected. Thanks and regards, Planning analytics and Controller on Cloud team Published 09/15/2026 7:32 AM UTC Hello Team This email is to inform you that the File Transfer Service experienced an issue in the EU region. The issue was identified and has now been resolved.IBM continues to monitor the service closely to ensure stability. Our apologies for this inconvenience. Thanks and regards, Planning analytics and Controller on Cloud team",
-      "status": "resolved",
+      "status": "closed",
       "impact": "",
       "created_at": "Sep 15, 2026, 7:32:21 AM",
       "updated_at": "Sep 15, 2026, 7:32:21 AM",
