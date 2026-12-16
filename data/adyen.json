@@ -4,18 +4,18 @@
   "source": "https://status.adyen.com/",
   "historySource": "https://status.adyen.com/incident-history#2026",
   "statusPage": "https://status.adyen.com/",
-  "fetchedAt": "2026-12-13T07:03:22.308Z",
-  "sourceUpdatedAt": "2026-12-13T07:03:22.308Z",
-  "updated": "2026-12-13T07:03:22.308Z",
+  "fetchedAt": "2026-12-16T03:14:57.753Z",
+  "sourceUpdatedAt": "2026-12-16T03:14:57.753Z",
+  "updated": "2026-12-16T03:14:57.753Z",
   "status": "Active incident",
   "activeIncidents": [
     {
-      "name": "Adyen active incident: Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods Updated December 04 2026, 09:47 CET Intersolve has informed us that its platform remains unavailable, and transactions processed continue to fail whilst there is no timeline for restoring service. This issue is outside of our control and is being resolved by Intersolve. We will provide a new update as soon as a restoration timeline is shared or service is restored. You can also follow Intersolve's progress on their status page: https://www.status.intersolve.com/ Updated December 03 2026, 10:46 CET Intersolve has confirmed that they are experiencing an issue. Their technical teams are working to resolve it as soon as possible. We will provide an update as soon as it becomes available. Identified December 02 2026, 22:59 CET We have identified an issue outside of our platform resulting in higher error rates for transactions processed through Intersolve starting at 22:00 CET. We have contacted Intersolve and we will provide an update as soon as it becomes available.",
+      "name": "Adyen active incident: Boost Wallet is experiencing higher error rates December 15 2026, 09:05 CET Payment methods Identified December 15 2026, 09:05 CET We have identified an issue outside of our platform resulting in higher error rates for transactions processed through Boost Wallet starting at 07:40 CEST. We have contacted Boost Wallet and we will provide an update as soon as it becomes available. Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods",
       "body": "Detected from rendered Adyen public status page scrape.",
       "status": "active",
       "impact": "minor",
-      "created_at": "2026-12-13T07:03:22.308Z",
-      "updated_at": "2026-12-13T07:03:22.308Z",
+      "created_at": "2026-12-16T03:14:57.753Z",
+      "updated_at": "2026-12-16T03:14:57.753Z",
       "incident_updates": [
         {
           "body": "Detected from rendered Adyen public status page scrape."
@@ -27,8 +27,22 @@
   "upcomingMaintenances": [],
   "recentIncidents": [
     {
+      "name": "Boost Wallet is experiencing higher error rates",
+      "body": "Detected from Adyen incident history page scrape.",
+      "status": "resolved",
+      "impact": "minor",
+      "created_at": "2026-12-15T08:05:00.000Z",
+      "updated_at": "2026-12-15T08:05:00.000Z",
+      "resolved_at": "2026-12-15T08:05:00.000Z",
+      "incident_updates": [
+        {
+          "body": "Detected from Adyen incident history page scrape."
+        }
+      ]
+    },
+    {
       "name": "American Express 3D Secure is experiencing higher error rates",
-      "body": "Component: Payments",
+      "body": "Detected from Adyen incident history page scrape.",
       "status": "resolved",
       "impact": "minor",
       "created_at": "2026-12-13T04:52:00.000Z",
@@ -36,21 +50,7 @@
       "resolved_at": "2026-12-13T04:52:00.000Z",
       "incident_updates": [
         {
-          "body": "Component: Payments"
-        }
-      ]
-    },
-    {
-      "name": "Partial degraded performance for modifications and Customer Area payments details",
-      "body": "Component: Payments",
-      "status": "resolved",
-      "impact": "minor",
-      "created_at": "2026-12-11T20:59:00.000Z",
-      "updated_at": "2026-12-11T20:59:00.000Z",
-      "resolved_at": "2026-12-11T20:59:00.000Z",
-      "incident_updates": [
-        {
-          "body": "Component: Payments"
+          "body": "Detected from Adyen incident history page scrape."
         }
       ]
     },
