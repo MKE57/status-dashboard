@@ -4,18 +4,18 @@
   "source": "https://status.adyen.com/",
   "historySource": "https://status.adyen.com/incident-history#2026",
   "statusPage": "https://status.adyen.com/",
-  "fetchedAt": "2026-12-19T14:45:16.502Z",
-  "sourceUpdatedAt": "2026-12-19T14:45:16.502Z",
-  "updated": "2026-12-19T14:45:16.502Z",
+  "fetchedAt": "2026-12-20T00:51:23.333Z",
+  "sourceUpdatedAt": "2026-12-20T00:51:23.333Z",
+  "updated": "2026-12-20T00:51:23.333Z",
   "status": "Active incident",
   "activeIncidents": [
     {
-      "name": "Adyen active incident: MoMo is experiencing higher error rates December 19 2026, 13:06 CET Payment methods Identified December 19 2026, 13:06 CET We have identified an issue outside of our platform resulting in higher error rates for transactions processed through MoMo starting at 12:30 CET. We have contacted MoMo and we will provide an update as soon as it becomes available. Boost Wallet is experiencing higher error rates December 15 2026, 09:05 CET Payment methods Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods",
+      "name": "Adyen active incident: Cellulant is experiencing higher refusal rates December 20 2026, 01:03 CET Payment methods Identified December 20 2026, 01:03 CET We have identified an issue outside of our platform resulting in higher refusal rates for transactions processed through Cellulant starting at 23:40 CET. We have contacted Cellulant and we will provide an update as soon as it becomes available. MoMo is experiencing higher error rates December 19 2026, 13:06 CET Payment methods Boost Wallet is experiencing higher error rates December 15 2026, 09:05 CET Payment methods Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods",
       "body": "Detected from rendered Adyen public status page scrape.",
       "status": "active",
       "impact": "minor",
-      "created_at": "2026-12-19T14:45:16.502Z",
-      "updated_at": "2026-12-19T14:45:16.502Z",
+      "created_at": "2026-12-20T00:51:23.333Z",
+      "updated_at": "2026-12-20T00:51:23.333Z",
       "incident_updates": [
         {
           "body": "Detected from rendered Adyen public status page scrape."
@@ -26,6 +26,20 @@
   "activeMaintenances": [],
   "upcomingMaintenances": [],
   "recentIncidents": [
+    {
+      "name": "Cellulant is experiencing higher refusal rates",
+      "body": "Detected from Adyen incident history page scrape.",
+      "status": "resolved",
+      "impact": "minor",
+      "created_at": "2026-12-20T00:03:00.000Z",
+      "updated_at": "2026-12-20T00:03:00.000Z",
+      "resolved_at": "2026-12-20T00:03:00.000Z",
+      "incident_updates": [
+        {
+          "body": "Detected from Adyen incident history page scrape."
+        }
+      ]
+    },
     {
       "name": "MoMo is experiencing higher error rates",
       "body": "Detected from Adyen incident history page scrape.",
@@ -48,20 +62,6 @@
       "created_at": "2026-12-15T08:05:00.000Z",
       "updated_at": "2026-12-15T08:05:00.000Z",
       "resolved_at": "2026-12-15T08:05:00.000Z",
-      "incident_updates": [
-        {
-          "body": "Detected from Adyen incident history page scrape."
-        }
-      ]
-    },
-    {
-      "name": "Intersolve is experiencing higher error rates",
-      "body": "Detected from Adyen incident history page scrape.",
-      "status": "resolved",
-      "impact": "minor",
-      "created_at": "2026-12-02T21:59:00.000Z",
-      "updated_at": "2026-12-02T21:59:00.000Z",
-      "resolved_at": "2026-12-02T21:59:00.000Z",
       "incident_updates": [
         {
           "body": "Detected from Adyen incident history page scrape."
