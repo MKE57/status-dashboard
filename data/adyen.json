@@ -4,18 +4,18 @@
   "source": "https://status.adyen.com/",
   "historySource": "https://status.adyen.com/incident-history#2026",
   "statusPage": "https://status.adyen.com/",
-  "fetchedAt": "2026-12-20T11:15:07.270Z",
-  "sourceUpdatedAt": "2026-12-20T11:15:07.270Z",
-  "updated": "2026-12-20T11:15:07.270Z",
+  "fetchedAt": "2026-12-21T09:48:25.764Z",
+  "sourceUpdatedAt": "2026-12-21T09:48:25.764Z",
+  "updated": "2026-12-21T09:48:25.764Z",
   "status": "Active incident",
   "activeIncidents": [
     {
-      "name": "Adyen active incident: MoMo is experiencing higher error rates December 19 2026, 13:06 CET Payment methods Identified December 19 2026, 13:06 CET We have identified an issue outside of our platform resulting in higher error rates for transactions processed through MoMo starting at 12:30 CET. We have contacted MoMo and we will provide an update as soon as it becomes available. Boost Wallet is experiencing higher error rates December 15 2026, 09:05 CET Payment methods Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods",
+      "name": "Adyen active incident: Boost Wallet is experiencing higher error rates December 15 2026, 09:05 CET Payment methods Updated December 16 2026, 17:00 CET We have received confirmation from Boost Wallet that the higher error rates are caused by ongoing emergency maintenance on their side. The channel is temporarily unavailable. Boost has posted a notice on their announcement page: https://status.fiuu.com/ It was not confirmed how long the maintenance will take, but the estimated impact window is from Monday, 14 December 2026, 17:00 to Thursday, 17 December 2026, 05:00 (CET). We will send the following update once Boost confirms the service has recovered and it is safe to re-enable Boost Wallet. Identified December 15 2026, 09:05 CET We have identified an issue outside of our platform resulting in higher error rates for transactions processed through Boost Wallet starting at 07:40 CEST. We have contacted Boost Wallet and we will provide an update as soon as it becomes available. Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods",
       "body": "Detected from rendered Adyen public status page scrape.",
       "status": "active",
       "impact": "minor",
-      "created_at": "2026-12-20T11:15:07.270Z",
-      "updated_at": "2026-12-20T11:15:07.270Z",
+      "created_at": "2026-12-21T09:48:25.764Z",
+      "updated_at": "2026-12-21T09:48:25.764Z",
       "incident_updates": [
         {
           "body": "Detected from rendered Adyen public status page scrape."
@@ -27,13 +27,13 @@
   "upcomingMaintenances": [],
   "recentIncidents": [
     {
-      "name": "MoMo is experiencing higher error rates",
+      "name": "Cellulant is experiencing higher refusal rates",
       "body": "Detected from Adyen incident history page scrape.",
       "status": "resolved",
       "impact": "minor",
-      "created_at": "2026-12-19T12:06:00.000Z",
-      "updated_at": "2026-12-19T12:06:00.000Z",
-      "resolved_at": "2026-12-19T12:06:00.000Z",
+      "created_at": "2026-12-20T00:03:00.000Z",
+      "updated_at": "2026-12-20T00:03:00.000Z",
+      "resolved_at": "2026-12-20T00:03:00.000Z",
       "incident_updates": [
         {
           "body": "Detected from Adyen incident history page scrape."
