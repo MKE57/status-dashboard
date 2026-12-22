@@ -4,18 +4,18 @@
   "source": "https://status.adyen.com/",
   "historySource": "https://status.adyen.com/incident-history#2026",
   "statusPage": "https://status.adyen.com/",
-  "fetchedAt": "2026-12-22T16:02:53.336Z",
-  "sourceUpdatedAt": "2026-12-22T16:02:53.336Z",
-  "updated": "2026-12-22T16:02:53.336Z",
+  "fetchedAt": "2026-12-22T21:25:06.272Z",
+  "sourceUpdatedAt": "2026-12-22T21:25:06.272Z",
+  "updated": "2026-12-22T21:25:06.272Z",
   "status": "Active incident",
   "activeIncidents": [
     {
-      "name": "Adyen active incident: Account Transactions Statement report generation delay December 22 2026, 12:17 CET Interfaces and operations Identified December 22 2026, 12:17 CET We are investigating an issue on December 22, 2026, resulting in report generation delays for Account Transactions Statement reports. For scheduled reports, it is not necessary to manually request them via the Customer Area as they will be generated automatically once the issue is resolved. Merchants who already received the webhook notifications might face errors trying to download their reports. Our engineering teams are actively investigating. We will provide further updates as soon as we have more information. Boost Wallet is experiencing higher error rates December 15 2026, 09:05 CET Payment methods Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods",
+      "name": "Adyen active incident: Boost Wallet is experiencing higher error rates December 15 2026, 09:05 CET Payment methods Updated December 22 2026, 12:15 CET We continue to monitor the situation and can confirm that Boost Wallet remains unavailable. The disruption was previously attributed to emergency maintenance on Boost's side. However, we have not received further confirmation regarding the current status or expected restoration timeline. We will provide a further update as soon as more information becomes available or the service has been confirmed as restored. For further information, please refer to Boost's status page: https://status.fiuu.com/. Updated December 16 2026, 17:00 CET We have received confirmation from Boost Wallet that the higher error rates are caused by ongoing emergency maintenance on their side. The channel is temporarily unavailable. Boost has posted a notice on their announcement page: https://status.fiuu.com/ It was not confirmed how long the maintenance will take, but the estimated impact window is from Monday, 14 December 2026, 17:00 to Thursday, 17 December 2026, 05:00 (CET). We will send the following update once Boost confirms the service has recovered and it is safe to re-enable Boost Wallet. Identified December 15 2026, 09:05 CET We have identified an issue outside of our platform resulting in higher error rates for transactions processed through Boost Wallet starting at 07:40 CEST. We have contacted Boost Wallet and we will provide an update as soon as it becomes available. Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods",
       "body": "Detected from rendered Adyen public status page scrape.",
       "status": "active",
       "impact": "minor",
-      "created_at": "2026-12-22T16:02:53.336Z",
-      "updated_at": "2026-12-22T16:02:53.336Z",
+      "created_at": "2026-12-22T21:25:06.272Z",
+      "updated_at": "2026-12-22T21:25:06.272Z",
       "incident_updates": [
         {
           "body": "Detected from rendered Adyen public status page scrape."
