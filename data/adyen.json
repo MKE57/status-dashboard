@@ -4,9 +4,9 @@
   "source": "https://status.adyen.com/",
   "historySource": "https://status.adyen.com/incident-history#2026",
   "statusPage": "https://status.adyen.com/",
-  "fetchedAt": "2026-12-24T15:14:50.292Z",
-  "sourceUpdatedAt": "2026-12-24T15:14:50.292Z",
-  "updated": "2026-12-24T15:14:50.292Z",
+  "fetchedAt": "2026-12-24T20:44:01.213Z",
+  "sourceUpdatedAt": "2026-12-24T20:44:01.213Z",
+  "updated": "2026-12-24T20:44:01.213Z",
   "status": "Active incident",
   "activeIncidents": [
     {
@@ -14,8 +14,8 @@
       "body": "Detected from rendered Adyen public status page scrape.",
       "status": "active",
       "impact": "minor",
-      "created_at": "2026-12-24T15:14:50.292Z",
-      "updated_at": "2026-12-24T15:14:50.292Z",
+      "created_at": "2026-12-24T20:44:01.213Z",
+      "updated_at": "2026-12-24T20:44:01.213Z",
       "incident_updates": [
         {
           "body": "Detected from rendered Adyen public status page scrape."
@@ -27,13 +27,13 @@
   "upcomingMaintenances": [],
   "recentIncidents": [
     {
-      "name": "Illicado via One-Prepaid is experiencing higher error rates",
+      "name": "Payout failures for a subset of Adyen for Platforms account holders in the EU",
       "body": "Detected from Adyen incident history page scrape.",
       "status": "resolved",
       "impact": "minor",
-      "created_at": "2026-12-24T12:35:00.000Z",
-      "updated_at": "2026-12-24T12:35:00.000Z",
-      "resolved_at": "2026-12-24T12:35:00.000Z",
+      "created_at": "2026-12-24T15:54:00.000Z",
+      "updated_at": "2026-12-24T15:54:00.000Z",
+      "resolved_at": "2026-12-24T15:54:00.000Z",
       "incident_updates": [
         {
           "body": "Detected from Adyen incident history page scrape."
