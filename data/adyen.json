@@ -4,18 +4,18 @@
   "source": "https://status.adyen.com/",
   "historySource": "https://status.adyen.com/incident-history#2026",
   "statusPage": "https://status.adyen.com/",
-  "fetchedAt": "2026-12-24T20:44:01.213Z",
-  "sourceUpdatedAt": "2026-12-24T20:44:01.213Z",
-  "updated": "2026-12-24T20:44:01.213Z",
+  "fetchedAt": "2026-12-25T00:55:05.647Z",
+  "sourceUpdatedAt": "2026-12-25T00:55:05.647Z",
+  "updated": "2026-12-25T00:55:05.647Z",
   "status": "Active incident",
   "activeIncidents": [
     {
-      "name": "Adyen active incident: Boost Wallet is experiencing higher error rates December 15 2026, 09:05 CET Payment methods Updated December 22 2026, 12:15 CET We continue to monitor the situation and can confirm that Boost Wallet remains unavailable. The disruption was previously attributed to emergency maintenance on Boost's side. However, we have not received further confirmation regarding the current status or expected restoration timeline. We will provide a further update as soon as more information becomes available or the service has been confirmed as restored. For further information, please refer to Boost's status page: https://status.fiuu.com/. Updated December 16 2026, 17:00 CET We have received confirmation from Boost Wallet that the higher error rates are caused by ongoing emergency maintenance on their side. The channel is temporarily unavailable. Boost has posted a notice on their announcement page: https://status.fiuu.com/ It was not confirmed how long the maintenance will take, but the estimated impact window is from Monday, 14 December 2026, 17:00 to Thursday, 17 December 2026, 05:00 (CET). We will send the following update once Boost confirms the service has recovered and it is safe to re-enable Boost Wallet. Identified December 15 2026, 09:05 CET We have identified an issue outside of our platform resulting in higher error rates for transactions processed through Boost Wallet starting at 07:40 CEST. We have contacted Boost Wallet and we will provide an update as soon as it becomes available. Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods",
+      "name": "Adyen active incident: Ticket is experiencing higher error rates December 25 2026, 00:16 CET Payment methods Identified December 25 2026, 00:16 CET We have identified an issue outside of our platform resulting in higher error rates for transactions processed through Ticket starting at 23:58 CET. We have contacted Ticket and we will provide an update as soon as it becomes available. Boost Wallet is experiencing higher error rates December 15 2026, 09:05 CET Payment methods Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods",
       "body": "Detected from rendered Adyen public status page scrape.",
       "status": "active",
       "impact": "minor",
-      "created_at": "2026-12-24T20:44:01.213Z",
-      "updated_at": "2026-12-24T20:44:01.213Z",
+      "created_at": "2026-12-25T00:55:05.647Z",
+      "updated_at": "2026-12-25T00:55:05.647Z",
       "incident_updates": [
         {
           "body": "Detected from rendered Adyen public status page scrape."
@@ -27,13 +27,13 @@
   "upcomingMaintenances": [],
   "recentIncidents": [
     {
-      "name": "Payout failures for a subset of Adyen for Platforms account holders in the EU",
+      "name": "Ticket is experiencing higher error rates",
       "body": "Detected from Adyen incident history page scrape.",
       "status": "resolved",
       "impact": "minor",
-      "created_at": "2026-12-24T15:54:00.000Z",
-      "updated_at": "2026-12-24T15:54:00.000Z",
-      "resolved_at": "2026-12-24T15:54:00.000Z",
+      "created_at": "2026-12-24T23:16:00.000Z",
+      "updated_at": "2026-12-24T23:16:00.000Z",
+      "resolved_at": "2026-12-24T23:16:00.000Z",
       "incident_updates": [
         {
           "body": "Detected from Adyen incident history page scrape."
