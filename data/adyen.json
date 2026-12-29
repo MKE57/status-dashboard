@@ -4,18 +4,18 @@
   "source": "https://status.adyen.com/",
   "historySource": "https://status.adyen.com/incident-history#2026",
   "statusPage": "https://status.adyen.com/",
-  "fetchedAt": "2026-12-28T16:30:20.193Z",
-  "sourceUpdatedAt": "2026-12-28T16:30:20.193Z",
-  "updated": "2026-12-28T16:30:20.193Z",
+  "fetchedAt": "2026-12-29T00:47:18.433Z",
+  "sourceUpdatedAt": "2026-12-29T00:47:18.433Z",
+  "updated": "2026-12-29T00:47:18.433Z",
   "status": "Active incident",
   "activeIncidents": [
     {
-      "name": "Adyen active incident: Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods Updated December 22 2026, 11:23 CET We continue to monitor the situation and can confirm that the issue remains ongoing. Intersolve has reported progress in its recovery efforts, with several services gradually being restored. However, the full restoration of services is still ongoing, and no confirmed timeline for complete recovery has been communicated. You can also follow Intersolve's progress in more details on their status page: https://www.status.intersolve.com/ Updated December 04 2026, 09:47 CET Intersolve has informed us that its platform remains unavailable, and transactions processed continue to fail whilst there is no timeline for restoring service. This issue is outside of our control and is being resolved by Intersolve. We will provide a new update as soon as a restoration timeline is shared or service is restored. You can also follow Intersolve's progress on their status page: https://www.status.intersolve.com/ Updated December 03 2026, 10:46 CET Intersolve has confirmed that they are experiencing an issue. Their technical teams are working to resolve it as soon as possible. We will provide an update as soon as it becomes available. Identified December 02 2026, 22:59 CET We have identified an issue outside of our platform resulting in higher error rates for transactions processed through Intersolve starting at 22:00 CET. We have contacted Intersolve and we will provide an update as soon as it becomes available.",
+      "name": "Adyen active incident: Partial payout delay for a subset of USD payouts to Chase bank accounts December 28 2026, 22:03 CET Payouts and transfers Updated December 28 2026, 22:03 CET We continue to investigate an external issue resulting in a subset of USD payouts processed with regular priority (ACH) to Chase bank accounts being returned. As a workaround to avoid further payout returns, affected customers are advised to manually update and re-submit Account Holder bank account details through the Customer Area. Please note that confirmation is not immediate upon submission as the updated bank details must first be reviewed and verified. Once the change has been confirmed, affected payouts will be automatically re-initiated according to customers’ configured payout schedules. Customers using Payout on on demand are advised to manually re-initiate affected payouts through the Customer Area. Adyen Docs: Getting paid Configure custom payout schedules Pay out on demand We remain in regular contact with Chase on this issue and will provide an update as soon as we have any new information. Updated December 24 2026, 23:43 CET We continue to investigate an external issue resulting in a subset of USD payouts processed with regular priority (ACH) to Chase bank accounts being returned. We have been in contact with Chase, which is investigating the issue, as it is external to Adyen. They have not yet identified the cause and there is no expected timeframe for their findings, so we cannot confirm an improvement at this time. We will continue to follow up with Chase and provide an update as soon as we have more information. Updated December 23 2026, 21:53 CET We continue to investigate an external issue resulting in a subset of USD payouts processed with regular priority (ACH) to Chase bank accounts being returned. We remain in close contact with Chase and continue to follow up with them to determine the cause. We are awaiting further information and cannot confirm an improvement at this time. Our engineering teams are continuing to investigate and monitor for further returns. We will provide an update as soon as we have more information. Identified December 22 2026, 19:03 CET We are investigating an external issue which started at 23:15 CET on December 21, 2026 resulting in a subset of USD payouts processed with regular priority (ACH) to Chase bank accounts being returned. As a result, a subset of customers might experience a delay in receiving their payouts that were originally scheduled for December 21, 2026. Affected payouts are returned with the reason \"Account number is invalid or missing\". Our engineering teams are actively investigating and coordinating with the affected partner to support resolution efforts. We will provide an update as soon as we have more information. Intersolve is experiencing higher error rates December 02 2026, 22:59 CET Payment methods",
       "body": "Detected from rendered Adyen public status page scrape.",
       "status": "active",
       "impact": "minor",
-      "created_at": "2026-12-28T16:30:20.193Z",
-      "updated_at": "2026-12-28T16:30:20.193Z",
+      "created_at": "2026-12-29T00:47:18.433Z",
+      "updated_at": "2026-12-29T00:47:18.433Z",
       "incident_updates": [
         {
           "body": "Detected from rendered Adyen public status page scrape."
@@ -27,13 +27,13 @@
   "upcomingMaintenances": [],
   "recentIncidents": [
     {
-      "name": "PayNow is experiencing offer conversion issues",
+      "name": "Partial payout delay for a subset of USD payouts to Chase bank accounts",
       "body": "Detected from Adyen incident history page scrape.",
       "status": "resolved",
       "impact": "minor",
-      "created_at": "2026-12-28T08:30:00.000Z",
-      "updated_at": "2026-12-28T08:30:00.000Z",
-      "resolved_at": "2026-12-28T08:30:00.000Z",
+      "created_at": "2026-12-28T21:03:00.000Z",
+      "updated_at": "2026-12-28T21:03:00.000Z",
+      "resolved_at": "2026-12-28T21:03:00.000Z",
       "incident_updates": [
         {
           "body": "Detected from Adyen incident history page scrape."
@@ -41,13 +41,13 @@
       ]
     },
     {
-      "name": "Multibanco is experiencing higher error rates",
+      "name": "PayNow is experiencing offer conversion issues",
       "body": "Detected from Adyen incident history page scrape.",
       "status": "resolved",
       "impact": "minor",
-      "created_at": "2026-12-27T14:35:00.000Z",
-      "updated_at": "2026-12-27T14:35:00.000Z",
-      "resolved_at": "2026-12-27T14:35:00.000Z",
+      "created_at": "2026-12-28T08:30:00.000Z",
+      "updated_at": "2026-12-28T08:30:00.000Z",
+      "resolved_at": "2026-12-28T08:30:00.000Z",
       "incident_updates": [
         {
           "body": "Detected from Adyen incident history page scrape."
